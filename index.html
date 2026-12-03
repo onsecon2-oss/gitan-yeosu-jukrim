@@ -132,7 +132,7 @@ a { color: inherit; }
 .qa.is-scroll .qa__dots { display: grid; gap: var(--s-2); position: absolute; right: var(--s-3); top: 50%; transform: translateY(-50%); margin: 0; padding: 0; list-style: none; }
 .qa__dots li { width: 8px; height: 8px; border-radius: var(--r-pill); background: var(--ink-3); opacity: .35; transition: opacity var(--dur), transform var(--dur); }
 .qa__dots li.is-on { opacity: 1; transform: scale(1.4); }
-@media (min-width: 768px) { .qa.is-scroll .qa__stage { padding-bottom: var(--s-6); } .qa.is-scroll .qa__dots { right: var(--s-6); } }
+@media (min-width: 768px) { .qa.is-scroll .qa__stage { padding-bottom: calc(var(--bar-h) + env(safe-area-inset-bottom, 0px) + var(--s-4)); } .qa.is-scroll .qa__dots { right: var(--s-6); } }
 
 .subj--orange, .cur--orange, .act-group--orange, .qa--orange, .tone--orange { --c: var(--orange-deep); --c-soft: var(--orange-soft); --c-ink: var(--orange-ink-deep); }
 .subj--sky, .cur--sky, .act-group--sky, .qa--sky, .tone--sky { --c: var(--sky); --c-soft: var(--sky-soft); --c-ink: var(--sky-ink); }
@@ -384,7 +384,7 @@ p, dd { max-width: 34em; }
 .qa.is-scroll .qa__item { justify-content: center; }
 .qa.is-scroll .qa__img { width: min(100%, 340px); margin: var(--s-3) auto; }
 .qa.is-scroll .qa__item:has(.qa__img) .qa__icon { display: none; }
-@media (max-width: 767px) { .qa.is-scroll .qa__img { width: min(86%, 300px); } }
+@media (max-width: 767px) { .qa.is-scroll .qa__img { width: auto; max-width: min(86%, 300px); max-height: 30svh; } }
 
 /* 공식 숫자 띠 + 안내문 (12/3) */
 .mins { list-style: none; display: flex; flex-wrap: wrap; gap: var(--s-4); margin: var(--s-5) 0 var(--s-7); padding: 0; }
@@ -482,10 +482,7 @@ p, dd { max-width: 34em; }
         <div><dt>한 달</dt><dd>16회</dd></div>
         <div><dt>월 교육비</dt><dd><span class="nowrap">195,000원</span></dd></div>
         <div class="fact--price"><dt>수업 1회(50분)</dt><dd><span class="nowrap">약 12,190원</span><small><span class="nowrap">195,000원</span> ÷ 월 <span class="nowrap">16회</span></small></dd></div>
-        <div><dt>교재비</dt><dd><span class="todo" title="교재비 포함 여부">준비중</span></dd></div>
-        <div><dt>요일별 시간대</dt><dd><span class="todo" title="요일별 수업 시간대">준비중</span></dd></div>
-        <div><dt>체험수업과 레벨테스트</dt><dd><span class="todo" title="체험수업·레벨테스트 안내">준비중</span></dd></div>
-      </dl>
+                              </dl>
     </div>
     <p class="flow__principle reveal">집중 시간은 15분 안팎이라, 짧은 수업을 번갈아 50분을 채웁니다.</p>
     <ol class="steps reveal"><li class="step tone--orange"><span class="step__icon"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M12 36l4-10L32 10l6 6L22 32l-10 4z"/><path d="M28 14l6 6"/></svg></span><div class="step__body"><h3>학습지로 기초 다지기</h3><p class="step__short">연산·국어를 매일 조금씩, 바로 피드백</p><details class="step__more"><summary>자세히</summary><p>연산 수학과 국어 학습지를 아이의 수준에 맞는 단계에서 매일 조금씩 풉니다. 푼 내용은 선생님이 바로 확인하고 피드백합니다.</p></details></div></li>
